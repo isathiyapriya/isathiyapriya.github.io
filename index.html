@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sathiyapriya S — Software Engineering Portfolio</title>
+  <meta name="description" content="Portfolio of Sathiyapriya S: Java Programming Intern at Codomax Digital Solutions, CS Undergraduate (2028), 253 LeetCode solved, and builder of 22 engineering projects." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand"><span class="brand-mark"></span>SATHIYAPRIYA S</a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Internships</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
+      </nav>
+      <a href="./resumes/Sathiyapriya_S_General.pdf" download="Sathiyapriya_S_General.pdf" class="nav-resume-btn">Resume ↓</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="status-pill"><span class="pulse-dot"></span>Available for Summer &amp; 6-month internships · Open to relocation</div>
+        <div class="hero-name-row">
+          <h1 id="heroName" aria-label="SATHIYAPRIYA S."><span id="typedName">SATHIYAPRIYA S</span><span id="typedDot" class="accent-dot">.</span><span class="typing-cursor" aria-hidden="true"></span></h1>
+        </div>
+        <p class="hero-role"><strong>Java Programming Intern</strong> (Codomax Digital Solutions) · B.E. Computer Science (2028)</p>
+        <p class="hero-summary">
+          Third-year Computer Science undergraduate at VSB College of Engineering and Technical Campus (CGPA 8.40).
+          Currently pursuing a remote <strong>Java Programming Internship at Codomax Digital Solutions</strong>,
+          with <strong>253 LeetCode problems solved</strong> (100-day consistency streak) and 20 CI-verified engineering repositories
+          spanning Full Stack, Backend, Frontend, Systems, AI/ML, Data Analytics, Cloud IaC, DevOps, Networking, and Cybersecurity.
+        </p>
+
+        <div class="cta-row">
+          <a href="#projects" class="btn btn-primary">Explore Projects ↓</a>
+          <a href="./resumes/Sathiyapriya_S_General.pdf" download="Sathiyapriya_S_General.pdf" class="btn">Resume ↓</a>
+          <a href="https://github.com/sathiya2906" target="_blank" rel="noopener noreferrer" class="btn">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/sathiyapriya29" target="_blank" rel="noopener noreferrer" class="btn">LinkedIn ↗</a>
+          <a href="https://leetcode.com/u/sathiyapriya29" target="_blank" rel="noopener noreferrer" class="btn">LeetCode (253) ↗</a>
+        </div>
+
+        <div class="stats-strip">
+          <div class="stat-card">
+            <div class="stat-value" data-count="20" data-suffix="+">20+</div>
+            <div class="stat-label">CI-Verified Repos</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" data-count="5" data-suffix="">5</div>
+            <div class="stat-label">Live Deployments</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" data-count="12" data-suffix="">12</div>
+            <div class="stat-label">Engineering Domains</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" data-count="253" data-suffix="">253</div>
+            <div class="stat-label">LeetCode Solved</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">8.40</div>
+            <div class="stat-label">B.E. CSE CGPA</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Domain-Grouped Engineering Catalog</p>
+            <h2>Projects</h2>
+          </div>
+          <p class="section-sub">Showing top highlights first — click <strong>View More</strong> to browse all 22 projects.</p>
+        </div>
+
+        <div class="explorer-bar">
+          <div class="search-wrap">
+            <input id="projectSearch" class="search-input" type="search" placeholder="Search projects (e.g. FastAPI, React, Java 21, Terraform, C++20, OWASP)…" aria-label="Search projects" />
+            <span id="resultCount" class="result-count"></span>
+          </div>
+          <div id="filterPills" class="filter-pills" role="group" aria-label="Filter projects by domain"></div>
+        </div>
+
+        <div id="projectsGrid" class="projects-grid"></div>
+        <div id="viewMoreWrap" class="view-more-wrap"></div>
+      </div>
+    </section>
+
+    <section id="experience" class="section reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Work Experience</p>
+            <h2>Internships</h2>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item current reveal">
+            <div class="timeline-rail" aria-hidden="true"><span class="timeline-dot"></span></div>
+            <article class="exp-card">
+              <div class="exp-top">
+                <h3>Java Programming Intern</h3>
+                <span class="exp-date">Nov 2026 – Present (Ongoing)</span>
+              </div>
+              <p class="exp-org"><strong>Codomax Digital Solutions</strong> · Remote (1-Month Program: 27 Nov – 27 Dec 2026)</p>
+              <ul class="exp-list">
+                <li>Selected as a Java Programming Intern (Intern ID: <code>CDS/INTERN/262594</code>) for a structured 30-day remote internship program.</li>
+                <li>Completing assigned Java development tasks, hands-on project milestones, and progress tracking via the internship portal.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Honest Proficiency Tiers</p>
+            <h2>Technical Skills</h2>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group reveal">
+            <h3>Comfortable</h3>
+            <div class="skill-chips">
+              <span class="skill-chip strong">Python</span>
+              <span class="skill-chip strong">Java</span>
+              <span class="skill-chip strong">C</span>
+              <span class="skill-chip strong">C++</span>
+              <span class="skill-chip strong">HTML</span>
+              <span class="skill-chip strong">CSS</span>
+              <span class="skill-chip strong">JavaScript</span>
+              <span class="skill-chip strong">Linux (CLI &amp; OS)</span>
+              <span class="skill-chip strong">Windows</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3>Working Knowledge</h3>
+            <div class="skill-chips">
+              <span class="skill-chip">React</span>
+              <span class="skill-chip">Node.js</span>
+              <span class="skill-chip">FastAPI</span>
+              <span class="skill-chip">SQL / SQLite</span>
+              <span class="skill-chip">MySQL</span>
+              <span class="skill-chip">PostgreSQL</span>
+              <span class="skill-chip">Supabase</span>
+              <span class="skill-chip">Tailwind CSS</span>
+              <span class="skill-chip">TensorFlow / Keras</span>
+              <span class="skill-chip">Git &amp; GitHub</span>
+              <span class="skill-chip">GitHub Actions</span>
+              <span class="skill-chip">Terraform (IaC)</span>
+              <span class="skill-chip">Vercel</span>
+              <span class="skill-chip">DSA (253 LeetCode)</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3>Familiar (Learning)</h3>
+            <div class="skill-chips">
+              <span class="skill-chip">Advanced JavaScript</span>
+              <span class="skill-chip">TypeScript</span>
+              <span class="skill-chip">Express.js</span>
+              <span class="skill-chip">REST APIs</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Academic Background</p>
+            <h2>Education</h2>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item current reveal">
+            <div class="timeline-rail" aria-hidden="true"><span class="timeline-dot"></span></div>
+            <article class="exp-card">
+              <div class="exp-top">
+                <h3>B.E. Computer Science and Engineering</h3>
+                <span class="exp-date">2024 – 2028 (Expected)</span>
+              </div>
+              <p class="exp-org"><strong>VSB College of Engineering and Technical Campus, Coimbatore</strong> · CGPA: 8.40 / 10</p>
+              <ul class="exp-list">
+                <li><strong>Standing:</strong> Third-year undergraduate focused on software engineering, backend systems, and web technologies.</li>
+                <li><strong>Relevant Coursework:</strong> Data Structures &amp; Algorithms (DSA), DBMS, Computer Networks, Cloud Computing.</li>
+                <li><strong>Achievement:</strong> 253 LeetCode problems solved (113 Easy, 104 Medium, 36 Hard) with a 100-day consistency streak.</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-rail" aria-hidden="true"><span class="timeline-dot"></span></div>
+            <article class="exp-card">
+              <div class="exp-top">
+                <h3>Higher Secondary Certificate (HSC, Class 12)</h3>
+                <span class="exp-date done">2023 – 2024</span>
+              </div>
+              <p class="exp-org"><strong>Kathiravan Matriculation Hr. Sec. School</strong> · Score: 83.66%</p>
+              <ul class="exp-list">
+                <li>Completed Higher Secondary Education in Tamil Nadu with strong quantitative and computing fundamentals.</li>
+                <li><strong>Languages Spoken:</strong> English (Fluent) · Tamil (Native).</li>
+                <li><strong>Location:</strong> Tiruppur, Tamil Nadu · Open to relocation across India.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications" class="section reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Verified Learning</p>
+            <h2>Certifications</h2>
+          </div>
+        </div>
+
+        <div class="certs-grid">
+          <div class="cert-card reveal">
+            <div class="cert-title">Python</div>
+            <div class="cert-issuer">Infosys Springboard</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-title">Full Stack Web Development</div>
+            <div class="cert-issuer">Udemy</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-title">Java Basics</div>
+            <div class="cert-issuer">HackerRank</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-title">Programming in Java</div>
+            <div class="cert-issuer">NPTEL</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-title">Deloitte Australia Data Analytics Job Simulation</div>
+            <div class="cert-issuer">Deloitte</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer reveal">
+    <div class="container">
+      <p class="eyebrow">Connect</p>
+      <h2 style="font-family:var(--font-display);font-size:2rem;margin:0 0 8px">Open to Internship Opportunities</h2>
+      <p style="color:var(--ink-soft);margin:0">Tiruppur, Tamil Nadu · Available for Summer &amp; 6-month internships · Open to relocation</p>
+      <div class="footer-links">
+        <button type="button" id="openResumeModalBtn" class="btn btn-primary">Download Resume ↓</button>
+        <a href="https://www.linkedin.com/in/sathiyapriya29" target="_blank" rel="noopener noreferrer" class="btn">Message on LinkedIn ↗</a>
+        <a href="https://github.com/sathiya2906" target="_blank" rel="noopener noreferrer" class="btn">GitHub ↗</a>
+        <a href="https://leetcode.com/u/sathiyapriya29" target="_blank" rel="noopener noreferrer" class="btn">LeetCode ↗</a>
+      </div>
+      <p class="copyright">© 2026 Sathiyapriya S · Static portfolio hosted on GitHub Pages</p>
+    </div>
+  </footer>
+
+  <div id="projectModal" class="modal-backdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-label="Project details">
+      <button type="button" id="modalClose" class="modal-close" aria-label="Close modal">×</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <div id="resumeModal" class="modal-backdrop" hidden>
+    <div class="modal resume-modal" role="dialog" aria-modal="true" aria-label="Download Resume">
+      <button type="button" id="resumeModalClose" class="modal-close" aria-label="Close resume modal">×</button>
+      <span class="domain-tag">ATS-Friendly · 1-Page A4 PDF</span>
+      <h3>Download Resume</h3>
+      <p class="resume-modal-desc">Choose the General resume or pick a specific role-tailored version below.</p>
+      <label class="resume-label" id="resumeDropdownLabel">Select Resume Version</label>
+      <div class="glass-dropdown" id="resumeDropdown">
+        <button type="button" id="resumeDropdownTrigger" class="glass-dropdown-trigger" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="resumeDropdownLabel">
+          <span id="resumeDropdownText">General (All Tech Stacks)</span>
+          <svg class="glass-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <ul id="resumeDropdownMenu" class="glass-dropdown-menu" role="listbox" aria-labelledby="resumeDropdownLabel" hidden>
+          <li role="option" data-value="Sathiyapriya_S_General.pdf" aria-selected="true" class="active">General (All Tech Stacks)</li>
+          <li role="option" data-value="Sathiyapriya_S_SDE_Intern.pdf" aria-selected="false">Software Development Engineer (SDE) Intern</li>
+          <li role="option" data-value="Sathiyapriya_S_Frontend_Intern.pdf" aria-selected="false">Frontend Engineering Intern</li>
+          <li role="option" data-value="Sathiyapriya_S_Backend_Intern.pdf" aria-selected="false">Backend Engineering Intern</li>
+          <li role="option" data-value="Sathiyapriya_S_Full_Stack_Intern.pdf" aria-selected="false">Full Stack Engineering Intern</li>
+          <li role="option" data-value="Sathiyapriya_S_AI_ML_Intern.pdf" aria-selected="false">AI / Machine Learning Intern</li>
+          <li role="option" data-value="Sathiyapriya_S_Data_Analytics_Intern.pdf" aria-selected="false">Data Analytics Intern</li>
+          <li role="option" data-value="Sathiyapriya_S_Product_Analytics_BI_Intern.pdf" aria-selected="false">Product Analytics / BI Intern</li>
+          <li role="option" data-value="Sathiyapriya_S_Database_SQL_Intern.pdf" aria-selected="false">Database &amp; SQL Engineering Intern</li>
+          <li role="option" data-value="Sathiyapriya_S_Cybersecurity_Intern.pdf" aria-selected="false">Cybersecurity Intern</li>
+          <li role="option" data-value="Sathiyapriya_S_SOC_AppSec_Intern.pdf" aria-selected="false">SOC / AppSec Analyst Intern</li>
+          <li role="option" data-value="Sathiyapriya_S_QA_SDET_Intern.pdf" aria-selected="false">QA / SDET Intern</li>
+          <li role="option" data-value="Sathiyapriya_S_SRE_Observability_Intern.pdf" aria-selected="false">SRE / Reliability Intern</li>
+          <li role="option" data-value="Sathiyapriya_S_Cloud_Engineer_Intern.pdf" aria-selected="false">Cloud Engineering Intern</li>
+          <li role="option" data-value="Sathiyapriya_S_AWS_Intern.pdf" aria-selected="false">AWS Cloud Intern</li>
+          <li role="option" data-value="Sathiyapriya_S_GCP_Intern.pdf" aria-selected="false">GCP Infrastructure Intern</li>
+          <li role="option" data-value="Sathiyapriya_S_DevOps_Intern.pdf" aria-selected="false">DevOps Engineering Intern</li>
+          <li role="option" data-value="Sathiyapriya_S_Network_Engineer_Intern.pdf" aria-selected="false">Network Engineering Intern</li>
+          <li role="option" data-value="Sathiyapriya_S_Python_Developer_Intern.pdf" aria-selected="false">Python Developer Intern</li>
+          <li role="option" data-value="Sathiyapriya_S_Java_Developer_Intern.pdf" aria-selected="false">Java Developer Intern</li>
+          <li role="option" data-value="Sathiyapriya_S_CPP_Systems_Intern.pdf" aria-selected="false">C / C++ Systems Intern</li>
+        </ul>
+      </div>
+      <div class="resume-modal-actions">
+        <a id="downloadSelectedResumeBtn" href="./resumes/Sathiyapriya_S_General.pdf" download="Sathiyapriya_S_General.pdf" class="btn btn-primary">Download PDF ↓</a>
+        <span id="resumeDownloadHint" class="resume-hint">Public web copy · contact via LinkedIn</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="./projects-data.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
