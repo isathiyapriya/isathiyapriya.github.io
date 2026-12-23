@@ -1,6 +1,6 @@
 # Sathiyapriya S — Engineering Portfolio
 
-Static portfolio site hosted on GitHub Pages (`https://sathiya2906.github.io/`) showcasing 22 projects across 12 engineering domains, internship timeline, honest skill tiers, education, verified certifications, and downloadable 1-page ATS resumes.
+Static portfolio site hosted on GitHub Pages (`https://isathiyapriya.github.io/`) showcasing 22 projects across 12 engineering domains, internship timeline, honest skill tiers, education, verified certifications, and downloadable 1-page ATS resumes.
 
 ## Stack
 - Pure HTML, CSS, and vanilla JavaScript (zero build step, fast load)
