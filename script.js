@@ -1,4 +1,4 @@
-﻿/* Interactive filtering, live search, View More pagination, scroll animations, KPI counters, project modal, and resume download modal. */
+/* Interactive filtering, live search, View More pagination, scroll animations, KPI counters, project modal, and resume download modal. */
 (function () {
   const projects = window.PORTFOLIO_PROJECTS || [];
   const grid = document.getElementById('projectsGrid');
@@ -34,7 +34,7 @@
     downloadSelectedResumeBtn.setAttribute('href', `./resumes/${selectedResumeFile}`);
     downloadSelectedResumeBtn.setAttribute('download', selectedResumeFile);
     resumeDropdownText.textContent = selectedResumeLabel;
-    resumeDownloadHint.textContent = 'Public web copy Â· contact via LinkedIn';
+    resumeDownloadHint.textContent = 'Public web copy · contact via LinkedIn';
     resumeDropdownMenu.querySelectorAll('li').forEach((li) => {
       const isAct = li.getAttribute('data-value') === selectedResumeFile;
       li.classList.toggle('active', isAct);
@@ -81,7 +81,7 @@
       });
     });
     downloadSelectedResumeBtn.addEventListener('click', () => {
-      resumeDownloadHint.textContent = `Downloading ${selectedResumeLabel}â€¦`;
+      resumeDownloadHint.textContent = `Downloading ${selectedResumeLabel}…`;
     });
   }
 
@@ -179,7 +179,7 @@
 
   const openModal = (proj) => {
     const liveHtml = proj.live
-      ? `<a class="action-link live" href="${esc(proj.live)}" target="_blank" rel="noopener noreferrer">Live Demo â†—</a>`
+      ? `<a class="action-link live" href="${esc(proj.live)}" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>`
       : '';
     modalBody.innerHTML = `
       <span class="domain-tag">${esc(proj.domain)}</span>
@@ -190,7 +190,7 @@
       <div class="chip-row">${proj.stack.map((s) => `<span class="chip">${esc(s)}</span>`).join('')}</div>
       <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:16px">
         ${liveHtml}
-        <a class="action-link" href="${esc(proj.source)}" target="_blank" rel="noopener noreferrer">View Source â†—</a>
+        <a class="action-link" href="${esc(proj.source)}" target="_blank" rel="noopener noreferrer">View Source ↗</a>
       </div>
     `;
     modalBackdrop.hidden = false;
@@ -234,7 +234,7 @@
     resultCount.textContent = `Showing ${shown.length} of ${filtered.length} projects`;
 
     if (filtered.length === 0) {
-      grid.innerHTML = `<div class="empty-state">No projects matched â€œ${esc(query)}â€. Try clearing the search or picking another domain.</div>`;
+      grid.innerHTML = `<div class="empty-state">No projects matched “${esc(query)}”. Try clearing the search or picking another domain.</div>`;
       viewMoreWrap.innerHTML = '';
       return;
     }
@@ -243,7 +243,7 @@
       .map((p, idx) => {
         const liveBadge = p.live ? `<span class="live-tag"><i class="live-dot"></i>Live</span>` : '';
         const liveBtn = p.live
-          ? `<a class="action-link live" href="${esc(p.live)}" target="_blank" rel="noopener noreferrer">Live Demo â†—</a>`
+          ? `<a class="action-link live" href="${esc(p.live)}" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>`
           : '';
         return `
           <article class="proj-card" style="animation-delay:${Math.min(idx * 40, 240)}ms">
@@ -257,8 +257,8 @@
             <div class="chip-row">${p.stack.slice(0, 5).map((s) => `<span class="chip">${esc(s)}</span>`).join('')}</div>
             <div class="card-actions">
               ${liveBtn}
-              <a class="action-link" href="${esc(p.source)}" target="_blank" rel="noopener noreferrer">Source â†—</a>
-              <button type="button" class="action-btn" data-id="${esc(p.id)}">Details â†’</button>
+              <a class="action-link" href="${esc(p.source)}" target="_blank" rel="noopener noreferrer">Source ↗</a>
+              <button type="button" class="action-btn" data-id="${esc(p.id)}">Details →</button>
             </div>
           </article>
         `;
@@ -279,7 +279,7 @@
       const remaining = filtered.length - visibleCount;
       const step = Math.min(PAGE_SIZE, remaining);
       viewMoreWrap.innerHTML = `
-        <button type="button" id="viewMoreBtn" class="btn btn-primary">View More (+${step} of ${remaining} remaining) â†“</button>
+        <button type="button" id="viewMoreBtn" class="btn btn-primary">View More (+${step} of ${remaining} remaining) ↓</button>
         <button type="button" id="showAllBtn" class="btn">Show All ${filtered.length}</button>
       `;
       document.getElementById('viewMoreBtn').addEventListener('click', () => {
@@ -291,7 +291,7 @@
         renderProjects();
       });
     } else {
-      viewMoreWrap.innerHTML = `<button type="button" id="showLessBtn" class="btn">Show Less â†‘</button>`;
+      viewMoreWrap.innerHTML = `<button type="button" id="showLessBtn" class="btn">Show Less ↑</button>`;
       document.getElementById('showLessBtn').addEventListener('click', () => {
         visibleCount = PAGE_SIZE;
         renderProjects();
