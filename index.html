@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sathiyapriya S — Software Engineering Portfolio</title>
-  <meta name="description" content="Portfolio of Sathiyapriya S: Java Programming Intern at Codomax Digital Solutions, CS Undergraduate (2028), 253 LeetCode solved, and builder of 22 engineering projects." />
+  <meta name="description" content="Portfolio of Sathiyapriya S: Java Programming Intern at Codomax Digital Solutions, CS Undergraduate (2028), 259 LeetCode solved, and builder of 22 engineering projects." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -18,13 +18,31 @@
       <a href="#top" class="brand"><span class="brand-mark"></span>SATHIYAPRIYA S</a>
       <nav class="nav-links" aria-label="Primary navigation">
         <a href="#projects">Projects</a>
+        <a href="#leetcode">LeetCode</a>
         <a href="#experience">Internships</a>
         <a href="#skills">Skills</a>
         <a href="#education">Education</a>
         <a href="#certifications">Certifications</a>
       </nav>
-      <a href="./resumes/Sathiyapriya_S_General.pdf" download="Sathiyapriya_S_General.pdf" class="nav-resume-btn">Resume ↓</a>
+      <div class="nav-actions">
+        <a href="./resumes/Sathiyapriya_S_General.pdf" download="Sathiyapriya_S_General.pdf" class="nav-resume-btn">Resume ↓</a>
+        <button type="button" id="mobileNavToggle" class="mobile-nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileNavDrawer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
     </div>
+    <nav id="mobileNavDrawer" class="mobile-nav-drawer" aria-label="Mobile navigation" hidden>
+      <a href="#projects">Projects</a>
+      <a href="#leetcode">LeetCode</a>
+      <a href="#experience">Internships</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#certifications">Certifications</a>
+    </nav>
   </header>
 
   <main id="top">
@@ -38,7 +56,7 @@
         <p class="hero-summary">
           Third-year Computer Science undergraduate at VSB College of Engineering and Technical Campus (CGPA 8.40).
           Currently pursuing a remote <strong>Java Programming Internship at Codomax Digital Solutions</strong>,
-          with <strong>253 LeetCode problems solved</strong> (100-day consistency streak) and 20 CI-verified engineering repositories
+          with <strong>259 LeetCode problems solved</strong> (207-day max streak) and 20 CI-verified engineering repositories
           spanning Full Stack, Backend, Frontend, Systems, AI/ML, Data Analytics, Cloud IaC, DevOps, Networking, and Cybersecurity.
         </p>
 
@@ -47,7 +65,7 @@
           <a href="./resumes/Sathiyapriya_S_General.pdf" download="Sathiyapriya_S_General.pdf" class="btn">Resume ↓</a>
           <a href="https://github.com/sathiya2906" target="_blank" rel="noopener noreferrer" class="btn">GitHub ↗</a>
           <a href="https://www.linkedin.com/in/sathiyapriya29" target="_blank" rel="noopener noreferrer" class="btn">LinkedIn ↗</a>
-          <a href="https://leetcode.com/u/sathiyapriya29" target="_blank" rel="noopener noreferrer" class="btn">LeetCode (253) ↗</a>
+          <a href="https://leetcode.com/u/sathiyapriya29" target="_blank" rel="noopener noreferrer" class="btn">LeetCode (259) ↗</a>
         </div>
 
         <div class="stats-strip">
@@ -64,12 +82,69 @@
             <div class="stat-label">Engineering Domains</div>
           </div>
           <div class="stat-card">
-            <div class="stat-value" data-count="253" data-suffix="">253</div>
+            <div class="stat-value" data-count="259" data-suffix="">259</div>
             <div class="stat-label">LeetCode Solved</div>
           </div>
           <div class="stat-card">
             <div class="stat-value">8.40</div>
             <div class="stat-label">B.E. CSE CGPA</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="leetcode" class="section lc-section reveal">
+      <div class="container">
+        <div class="lc-card" aria-label="LeetCode submission heatmap">
+          <div class="lc-header">
+            <div class="lc-title-row">
+              <span id="lcTotalCount" class="lc-total-num">—</span>
+              <span id="lcPeriodText" class="lc-period-text">submissions in the past one year</span>
+              <span class="lc-info-wrap" tabindex="0" aria-label="Submission calendar uses UTC dates synced from LeetCode public profile">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="12" y1="16" x2="12" y2="12"></line>
+                  <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                </svg>
+                <span class="lc-info-tip">UTC submission dates from LeetCode public profile (@sathiyapriya29)</span>
+              </span>
+            </div>
+
+            <div class="lc-meta-row">
+              <span class="lc-meta-item">Total active days: <strong id="lcActiveDays">—</strong></span>
+              <span class="lc-meta-item">Max streak: <strong id="lcMaxStreak">—</strong></span>
+              <div class="lc-dropdown" id="lcDropdown">
+                <button type="button" id="lcYearTrigger" class="lc-year-btn" aria-haspopup="listbox" aria-expanded="false">
+                  <span id="lcYearLabel">Current</span>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                </button>
+                <ul id="lcYearMenu" class="lc-year-menu" role="listbox" hidden></ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="lc-calendar-scroll">
+            <div id="lcMonths" class="lc-months" role="img" aria-label="Monthly submission heatmap grid"></div>
+          </div>
+
+          <div class="lc-footer">
+            <div class="lc-solved-row">
+              <a href="https://leetcode.com/u/sathiyapriya29" target="_blank" rel="noopener noreferrer" class="lc-profile-link">
+                <span class="lc-brand-dot" aria-hidden="true"></span>
+                <span>leetcode.com/u/sathiyapriya29 ↗</span>
+              </a>
+              <span id="lcSolvedBadges" class="lc-solved-badges"></span>
+              <span id="lcUpdatedAt" class="lc-updated"></span>
+            </div>
+            <div class="lc-legend" aria-hidden="true">
+              <span>Less</span>
+              <span class="lc-cell" data-level="0"></span>
+              <span class="lc-cell" data-level="1"></span>
+              <span class="lc-cell" data-level="2"></span>
+              <span class="lc-cell" data-level="3"></span>
+              <span class="lc-cell" data-level="4"></span>
+              <span>More</span>
+            </div>
           </div>
         </div>
       </div>
@@ -167,7 +242,7 @@
               <span class="skill-chip">GitHub Actions</span>
               <span class="skill-chip">Terraform (IaC)</span>
               <span class="skill-chip">Vercel</span>
-              <span class="skill-chip">DSA (253 LeetCode)</span>
+              <span class="skill-chip">DSA (259 LeetCode)</span>
             </div>
           </div>
 
@@ -205,7 +280,7 @@
               <ul class="exp-list">
                 <li><strong>Standing:</strong> Third-year undergraduate focused on software engineering, backend systems, and web technologies.</li>
                 <li><strong>Relevant Coursework:</strong> Data Structures &amp; Algorithms (DSA), DBMS, Computer Networks, Cloud Computing.</li>
-                <li><strong>Achievement:</strong> 253 LeetCode problems solved (113 Easy, 104 Medium, 36 Hard) with a 100-day consistency streak.</li>
+                <li><strong>Achievement:</strong> 259 LeetCode problems solved (115 Easy, 107 Medium, 37 Hard) with a 207-day max streak.</li>
               </ul>
             </article>
           </div>
@@ -315,8 +390,11 @@
     </div>
   </div>
 
+  <div id="lcTooltip" class="lc-tooltip" role="tooltip" hidden></div>
+
   <script src="./projects-data.js"></script>
   <script src="./resumes-data.js"></script>
+  <script src="./leetcode-data.js"></script>
   <script src="./script.js"></script>
 </body>
 </html>
