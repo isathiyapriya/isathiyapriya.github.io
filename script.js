@@ -567,6 +567,19 @@
       .filter((k) => Boolean(lcData.calendars[k]));
     let selectedKey = 'current';
 
+    if (lcData.solved && typeof lcData.solved.all === 'number') {
+      const totalAll = lcData.solved.all;
+      const heroLcBtn = document.querySelector('.cta-row a[href*="leetcode.com"]');
+      if (heroLcBtn) heroLcBtn.textContent = `LeetCode (${totalAll}) ↗`;
+      document.querySelectorAll('.stat-card').forEach((card) => {
+        const lbl = card.querySelector('.stat-label');
+        const val = card.querySelector('.stat-value');
+        if (lbl && val && /leetcode/i.test(lbl.textContent)) {
+          val.setAttribute('data-count', String(totalAll));
+          val.textContent = String(totalAll);
+        }
+      });
+    }
     if (lcData.solved && lcSolvedBadges) {
       const { all = 0, easy = 0, medium = 0, hard = 0 } = lcData.solved;
       lcSolvedBadges.innerHTML =
