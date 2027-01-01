@@ -601,7 +601,7 @@
     if (lcData.solved && lcSolvedBadges) {
       const { all = 0, easy = 0, medium = 0, hard = 0 } = lcData.solved;
       lcSolvedBadges.innerHTML =
-        `<span><strong style="color:#f6f6f8">${all}</strong> Solved</span>` +
+        `<span><strong style="color:#f3f7ff">${all}</strong> Solved</span>` +
         `<span class="lc-diff-easy">Easy ${easy}</span>` +
         `<span class="lc-diff-med">Med ${medium}</span>` +
         `<span class="lc-diff-hard">Hard ${hard}</span>`;
@@ -777,11 +777,11 @@
     }, { passive: true });
   }
 
-  // ===== Premium Red Interactive Click Ripple, Spark Burst, 3D Tilt & Spotlight =====
+  // ===== Premium #007EFF Interactive Click Ripple, Spark Burst, 3D Tilt & Spotlight =====
   const reduceMotionPref = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const finePointer = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
 
-  // 1. Soft crimson cursor spotlight behind canvas
+  // 1. Soft cursor spotlight behind the midnight obsidian canvas
   if (!reduceMotionPref && finePointer) {
     const spot = document.createElement('div');
     spot.className = 'cursor-spotlight';
@@ -807,7 +807,7 @@
     );
   }
 
-  // 2. Ripple wave + 8-dot crimson spark burst on clicks
+  // 2. Ripple wave + 8-dot electric azure spark burst on clicks
   const spawnRipple = (target, clientX, clientY) => {
     const rect = target.getBoundingClientRect();
     const size = Math.max(rect.width, rect.height, 44);
@@ -832,7 +832,7 @@
     layer.className = 'click-spark-layer';
     layer.style.left = `${clientX}px`;
     layer.style.top = `${clientY}px`;
-    const palette = ['#ef4444', '#f87171', '#ff4554', '#fca5a5', '#ffffff'];
+    const palette = ['#007eff', '#4da3ff', '#80c2ff', '#38bdf8', '#ffffff'];
     for (let i = 0; i < 8; i++) {
       const ang = (Math.PI * 2 * i) / 8 + (Math.random() - 0.5) * 0.3;
       const dist = 24 + Math.random() * 20;
@@ -866,7 +866,7 @@
     });
   }
 
-  // 3. Subtle 3D tilt + inner crimson edge spotlight on desktop cards
+  // 3. Subtle 3D tilt + inner azure edge spotlight on desktop cards
   if (!reduceMotionPref && finePointer) {
     const TILT_SEL = '.proj-card, .stat-card, .cert-card, .skill-group';
     let activeCard = null;
