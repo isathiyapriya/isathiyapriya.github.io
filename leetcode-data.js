@@ -1,26 +1,26 @@
 window.LEETCODE_DATA = {
   "username": "sathiyapriya29",
-  "updatedAt": "2026-12-29T13:12:43Z",
+  "updatedAt": "2027-01-01T11:33:39Z",
   "solved": {
-    "all": 259,
-    "easy": 115,
+    "all": 262,
+    "easy": 118,
     "medium": 107,
     "hard": 37
   },
   "activeYears": [
     2025,
-    2026
+    2026,
+    2027
   ],
   "calendars": {
     "current": {
       "label": "Current",
-      "start": "2025-12-30",
-      "end": "2026-12-29",
-      "totalSubmissions": 655,
-      "totalActiveDays": 341,
-      "maxStreak": 207,
+      "start": "2026-01-02",
+      "end": "2027-01-01",
+      "totalSubmissions": 656,
+      "totalActiveDays": 344,
+      "maxStreak": 210,
       "days": {
-        "2026-01-01": 2,
         "2026-01-04": 3,
         "2026-01-05": 6,
         "2026-01-06": 3,
@@ -360,7 +360,10 @@ window.LEETCODE_DATA = {
         "2026-12-26": 1,
         "2026-12-27": 1,
         "2026-12-28": 1,
-        "2026-12-29": 1
+        "2026-12-29": 1,
+        "2026-12-30": 1,
+        "2026-12-31": 1,
+        "2027-01-01": 1
       }
     },
     "2025": {
@@ -387,9 +390,9 @@ window.LEETCODE_DATA = {
       "label": "2026",
       "start": "2026-01-01",
       "end": "2026-12-31",
-      "totalSubmissions": 655,
-      "totalActiveDays": 341,
-      "maxStreak": 207,
+      "totalSubmissions": 657,
+      "totalActiveDays": 343,
+      "maxStreak": 209,
       "days": {
         "2026-01-01": 2,
         "2026-01-04": 3,
@@ -731,7 +734,20 @@ window.LEETCODE_DATA = {
         "2026-12-26": 1,
         "2026-12-27": 1,
         "2026-12-28": 1,
-        "2026-12-29": 1
+        "2026-12-29": 1,
+        "2026-12-30": 1,
+        "2026-12-31": 1
+      }
+    },
+    "2027": {
+      "label": "2027",
+      "start": "2027-01-01",
+      "end": "2027-12-31",
+      "totalSubmissions": 1,
+      "totalActiveDays": 1,
+      "maxStreak": 1,
+      "days": {
+        "2027-01-01": 1
       }
     }
   }
