@@ -1880,3 +1880,219 @@ a { color: inherit; }
     text-align: right;
   }
 }
+
+
+/* ===== Premium Obsidian Red Visual Polish, Motion & Click Effects ===== */
+
+/* Subtle ambient dot-matrix grid behind canvas (clipped cleanly, zero overflow) */
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: radial-gradient(rgba(248, 113, 113, 0.085) 1px, transparent 1px);
+  background-size: 28px 28px;
+  mask-image: radial-gradient(ellipse 80% 60% at 50% 10%, #000 10%, transparent 80%);
+  -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 10%, #000 10%, transparent 80%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Smooth ambient spotlight following cursor on desktop */
+.cursor-spotlight {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background: radial-gradient(
+    460px circle at var(--spot-x, 50vw) var(--spot-y, 20vh),
+    rgba(239, 68, 68, 0.10),
+    transparent 68%
+  );
+  transition: opacity 300ms ease;
+}
+
+@media (hover: none) {
+  .cursor-spotlight { display: none; }
+}
+
+/* Enhanced hero ambient crimson drift glow */
+body::before {
+  background: radial-gradient(circle, rgba(239, 68, 68, 0.20), rgba(153, 27, 34, 0.06) 45%, transparent 72%);
+  animation: crimsonDrift 11s ease-in-out infinite alternate;
+}
+
+@keyframes crimsonDrift {
+  0%   { transform: translate3d(0, 0, 0) scale(1); }
+  100% { transform: translate3d(-44px, 28px, 0) scale(1.12); }
+}
+
+/* Hero role crimson gradient shimmer sweep */
+.hero-role strong {
+  background: linear-gradient(90deg, #ef4444, #fca5a5, #ef4444);
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: crimsonShimmer 6s linear infinite;
+}
+
+@keyframes crimsonShimmer {
+  0%   { background-position: 0% center; }
+  100% { background-position: 220% center; }
+}
+
+/* Card interactive edge-glow & 3D tilt polish */
+.proj-card,
+.stat-card,
+.cert-card,
+.exp-card,
+.skill-group,
+.lc-card {
+  position: relative;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.proj-card::before,
+.stat-card::before,
+.cert-card::before,
+.skill-group::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(
+    260px circle at var(--card-mx, 50%) var(--card-my, 0%),
+    rgba(239, 68, 68, 0.14),
+    transparent 65%
+  );
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 260ms ease;
+}
+
+.proj-card:hover::before,
+.stat-card:hover::before,
+.cert-card:hover::before,
+.skill-group:hover::before {
+  opacity: 1;
+}
+
+.proj-card:hover {
+  border-color: rgba(239, 68, 68, 0.65);
+  box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.45),
+    0 0 0 1px rgba(239, 68, 68, 0.30),
+    0 0 28px rgba(239, 68, 68, 0.14);
+}
+
+.stat-card:hover,
+.cert-card:hover,
+.skill-group:hover {
+  border-color: rgba(239, 68, 68, 0.58);
+  box-shadow:
+    0 14px 32px rgba(0, 0, 0, 0.40),
+    0 0 20px rgba(239, 68, 68, 0.14);
+}
+
+/* Smooth animated card entrance when filtering projects */
+@keyframes cardEnter {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.975);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.proj-card.card-enter {
+  animation: cardEnter 360ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Pill click spring pop */
+@keyframes pillPop {
+  0%   { transform: scale(0.93); }
+  55%  { transform: scale(1.06); }
+  100% { transform: scale(1); }
+}
+
+.pill.pop-anim,
+.mode-tab.pop-anim {
+  animation: pillPop 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Expanding crimson click ripple ring */
+.click-ripple {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(254, 202, 202, 0.65) 0%, rgba(239, 68, 68, 0.40) 45%, transparent 72%);
+  transform: scale(0);
+  animation: rippleExpand 560ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  pointer-events: none;
+  z-index: 4;
+}
+
+@keyframes rippleExpand {
+  to {
+    transform: scale(2.8);
+    opacity: 0;
+  }
+}
+
+/* Click spark particle burst (8 crisp crimson dots radiating from pointer) */
+.click-spark-layer {
+  position: fixed;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  z-index: 150;
+}
+
+.click-spark {
+  position: absolute;
+  left: -3px;
+  top: -3px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--spark-color, #f87171);
+  box-shadow: 0 0 8px rgba(239, 68, 68, 0.85);
+  animation: sparkFly 520ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes sparkFly {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--dx), var(--dy)) scale(0.2);
+  }
+}
+
+/* Crisp glowing focus ring on active search inputs */
+.search-input:focus {
+  border-color: #ef4444;
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.25), 0 0 18px rgba(239, 68, 68, 0.16);
+}
+
+/* Active nav underline glow */
+.nav-links a::after {
+  box-shadow: 0 0 10px rgba(239, 68, 68, 0.72);
+}
+
+/* Respect reduced motion cleanly */
+@media (prefers-reduced-motion: reduce) {
+  body::before,
+  .hero-role strong,
+  .proj-card.card-enter,
+  .pill.pop-anim,
+  .click-ripple,
+  .click-spark {
+    animation: none !important;
+  }
+  .cursor-spotlight { display: none; }
+}
