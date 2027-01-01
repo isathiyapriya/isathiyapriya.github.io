@@ -71,3 +71,10 @@ All icons were downloaded directly from official sources and XML/image-verified.
 - `monitoring.svg` — https://raw.githubusercontent.com/AwesomeLogos/google-cloud-icons/main/docs/images/cloud_monitoring.svg
 - `pubsub.svg` — https://raw.githubusercontent.com/AwesomeLogos/google-cloud-icons/main/docs/images/pubsub.svg
 - `vpc.svg` — https://raw.githubusercontent.com/AwesomeLogos/google-cloud-icons/main/docs/images/virtual_private_cloud.svg
+
+## Certification & Issuer SVGs
+- `infosys.svg` — https://cdn.simpleicons.org/infosys/007CC3
+- `udemy.svg` — https://cdn.simpleicons.org/udemy/A435F0
+- `hackerrank.svg` — https://cdn.simpleicons.org/hackerrank/00EA64
+- `deloitte.svg` — https://www2.deloitte.com/content/dam/assets/logos/deloitte.svg (black text recolored #FFFFFF for dark theme, green dot unchanged)
+- `analytics.svg` — https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/bar-chart-3.svg
